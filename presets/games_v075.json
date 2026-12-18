@@ -1,0 +1,10 @@
+{
+  "loader": "MelonLoader",
+  "version": "0.7.5",
+  "profiles": [
+    "btd6",
+    "schedule-1",
+    "gorilla-tag",
+    "bonelab"
+  ]
+}
